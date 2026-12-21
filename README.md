@@ -168,12 +168,6 @@ Real products. Real deliveries. Explore a selection from our gallery.
 
 <br>
 
-<a name="contact"></a>
-
-<p align="center">
-  <a href="mailto:dennis@we-signage.com"><img src="./Documents/brand/contact.png" width="100%" alt="Let's build your next project. Your application. Our hardware. Tell us your screen size, platform and integration requirements. Email info@eellnet.com."></a>
-</p>
-
 <p align="center">
   <a href="mailto:info@eellnet.com"><strong>EMAIL OUR TEAM ↗</strong></a> &nbsp; / &nbsp;
   <a href="https://www.eellnet.com"><strong>VISIT HYY ↗</strong></a>
