@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#products"><img src="./Documents/brand/button-products-zh.png" width="31%" alt="探索产品"></a>
-  <a href="mailto:dennis@we-signage.com"><img src="./Documents/brand/button-contact-zh.png" width="31%" alt="联系团队"></a>
+  <a href="mailto:info@eellnet.com"><img src="./Documents/brand/button-contact-zh.png" width="31%" alt="联系团队"></a>
   <a href="https://www.youtube.com/@digitalsignagehyy9377"><img src="./Documents/brand/button-demo-zh.png" width="31%" alt="观看产品演示"></a>
 </p>
 
@@ -171,11 +171,11 @@ HYY 拥有超过十年的数字标牌与人机交互行业经验。我们的团�
 <a name="contact"></a>
 
 <p align="center">
-  <a href="mailto:dennis@we-signage.com"><img src="./Documents/brand/contact-zh.png" width="100%" alt="一起打造您的下一个项目。您的应用，我们的硬件。请告诉我们所需的屏幕尺寸、系统平台与集成需求。邮箱：dennis@we-signage.com。"></a>
+  <a href="mailto:info@eellnet.com"><img src="./Documents/brand/contact-zh.png" width="100%" alt="一起打造您的下一个项目。您的应用，我们的硬件。请告诉我们所需的屏幕尺寸、系统平台与集成需求。邮箱：info@eellnet.com。"></a>
 </p>
 
 <p align="center">
-  <a href="mailto:dennis@we-signage.com"><strong>发送邮件 ↗</strong></a> &nbsp; / &nbsp;
+  <a href="mailto:info@eellnet.com"><strong>发送邮件 ↗</strong></a> &nbsp; / &nbsp;
   <a href="https://wa.me/8617388781631"><strong>WHATSAPP ↗</strong></a> &nbsp; / &nbsp;
   <a href="https://www.eellnet.com"><strong>访问官网 ↗</strong></a>
 </p>
@@ -185,10 +185,9 @@ HYY 拥有超过十年的数字标牌与人机交互行业经验。我们的团�
 
 | 联系渠道 | 详细信息 |
 | :--- | :--- |
-| 邮箱 | [dennis@we-signage.com](mailto:dennis@we-signage.com) |
-| WhatsApp / 手机 | [+86 173 8878 1631](https://wa.me/8617388781631) |
-| 微信 | +86 133 4990 9990 |
-| 官方网站 | [eellnet.com](https://www.eellnet.com) ｜ [hyysz.com](https://www.hyysz.com) ｜ [we-signage.com](https://www.we-signage.com) |
+| 邮箱 | [info@eellnet.com](mailto:info@eellnet.com) |
+| WhatsApp / 手机 | [+86 17757838687](https://wa.me/8617757838687) |
+| 官方网站 | [eellnet.com](https://www.eellnet.com) ｜ [hyysz.com](https://www.hyysz.com) ｜
 | 产品采购平台 | [HYY 中国制造网店铺](https://we-signage.en.made-in-china.com/) |
 | LinkedIn | [关注 WeSignage](https://www.linkedin.com/in/wesignage/) |
 | YouTube | [产品视频与教程](https://www.youtube.com/@digitalsignagehyy9377) |
@@ -196,7 +195,7 @@ HYY 拥有超过十年的数字标牌与人机交互行业经验。我们的团�
 <details>
   <summary>查看位置地图</summary>
   <br>
-  <a href="https://www.we-signage.com"><img src="./Documents/img/map.jpg" alt="HYY 位置地图" width="600"></a>
+  <a href="https://www.eellnet.com"><img src="./Documents/img/map.jpg" alt="HYY 位置地图" width="600"></a>
 </details>
 
 </details>
