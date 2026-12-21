@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="#products"><img src="./Documents/brand/button-products.png" width="31%" alt="Explore products"></a>
-  <a href="mailto:dennis@we-signage.com"><img src="./Documents/brand/button-contact.png" width="31%" alt="Talk to our team"></a>
+  <a href="mailto:info@eellnet.com"><img src="./Documents/brand/button-contact.png" width="31%" alt="Talk to our team"></a>
   <a href="https://www.youtube.com/@digitalsignagehyy9377"><img src="./Documents/brand/button-demo.png" width="31%" alt="Watch product demos"></a>
 </p>
 
@@ -175,8 +175,7 @@ Real products. Real deliveries. Explore a selection from our gallery.
 </p>
 
 <p align="center">
-  <a href="mailto:dennis@we-signage.com"><strong>EMAIL OUR TEAM ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://wa.me/8617388781631"><strong>WHATSAPP ↗</strong></a> &nbsp; / &nbsp;
+  <a href="mailto:info@eellnet.com"><strong>EMAIL OUR TEAM ↗</strong></a> &nbsp; / &nbsp;
   <a href="https://www.eellnet.com"><strong>VISIT HYY ↗</strong></a>
 </p>
 
@@ -185,10 +184,9 @@ Real products. Real deliveries. Explore a selection from our gallery.
 
 | Channel | Details |
 | :--- | :--- |
-| Email | [dennis@we-signage.com](mailto:dennis@we-signage.com) |
-| WhatsApp / Mobile | [+86 173 8878 1631](https://wa.me/8617388781631) |
-| WeChat | +86 133 4990 9990 |
-| Websites | [eellnet.com](https://www.eellnet.com) ｜ [hyysz.com](https://www.hyysz.com) ｜ [we-signage.com](https://www.we-signage.com) |
+| Email | [info@eellnet.com](mailto:info@eellnet.com) |
+| WhatsApp / Mobile | [+86 17757838687](https://wa.me/8617757838687) |
+| Websites | [eellnet.com](https://www.eellnet.com) ｜ [hyysz.com](https://www.hyysz.com) ｜
 | Product marketplace | [HYY on Made-in-China](https://we-signage.en.made-in-china.com/) |
 | LinkedIn | [Connect with WeSignage](https://www.linkedin.com/in/wesignage/) |
 | YouTube | [Product videos & tutorials](https://www.youtube.com/@digitalsignagehyy9377) |
@@ -196,7 +194,7 @@ Real products. Real deliveries. Explore a selection from our gallery.
 <details>
   <summary>View our location map</summary>
   <br>
-  <a href="https://www.we-signage.com"><img src="./Documents/img/map.jpg" alt="HYY location map" width="600"></a>
+  <a href="https://www.eellnet.com"><img src="./Documents/img/map.jpg" alt="HYY location map" width="600"></a>
 </details>
 
 </details>
