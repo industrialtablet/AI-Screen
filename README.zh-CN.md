@@ -168,18 +168,6 @@ HYY 拥有超过十年的数字标牌与人机交互行业经验。我们的团�
 
 <br>
 
-<a name="contact"></a>
-
-<p align="center">
-  <a href="mailto:info@eellnet.com"><img src="./Documents/brand/contact-zh.png" width="100%" alt="一起打造您的下一个项目。您的应用，我们的硬件。请告诉我们所需的屏幕尺寸、系统平台与集成需求。邮箱：info@eellnet.com。"></a>
-</p>
-
-<p align="center">
-  <a href="mailto:info@eellnet.com"><strong>发送邮件 ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://wa.me/8617388781631"><strong>WHATSAPP ↗</strong></a> &nbsp; / &nbsp;
-  <a href="https://www.eellnet.com"><strong>访问官网 ↗</strong></a>
-</p>
-
 <details open>
   <summary><strong>全部联系方式与位置</strong></summary>
 
